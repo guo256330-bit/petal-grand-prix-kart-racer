@@ -1,0 +1,29 @@
+/* Petal Grand Prix — full-window canvas, letterboxed to 16:9 on any desktop. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #17351f;
+}
+body {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(120% 120% at 50% 30%, #2c6e3e 0%, #17351f 70%);
+}
+#game {
+  width: min(100vw, 177.78vh);
+  height: min(56.25vw, 100vh);
+  display: block;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  touch-action: none;
+}
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
